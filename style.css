@@ -1,0 +1,208 @@
+@font-face {
+    font-family: pin;
+    src: url('/Pin-Sans-MacOS-Regular-708c49dd\ \(6\).woff2');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+   
+}
+main
+{
+    height: 100%;
+    width: 100%;
+    font-family: pin;
+
+}
+
+nav{
+    
+    backdrop-filter: blur(5px);
+    background-color: #EFEEF2;
+    position: sticky;
+    top: 0;
+    left: 0;
+    height: 66px;
+    width: 100%;
+    transition:all linear 0.2s;
+    z-index: 99;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 60px;
+    box-shadow: 0 1px 5px rgba(55, 55, 55, 0.271);
+}
+
+ul{
+    height: 100%;
+    display: flex;
+    width: 25%;
+    justify-content: space-between;
+    align-items: center;
+
+}
+ul li{
+    list-style: none;
+    font-size: 1rem;
+    font-weight: 300;
+    cursor: pointer;
+}
+nav i{
+    font-size: 1.4rem;
+cursor: pointer;
+transition: all 2s linear;
+}
+
+nav i:hover{
+    scale: 1.2;
+}
+section.home{
+    padding: 20px 40px;
+    width: 100%;
+    min-height: 100%;
+    background-color: #EFEEF2;
+    
+}
+.homeCart{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    position: relative;
+    
+    z-index: 1;
+}
+.card{
+    flex-shrink: 0;
+position: relative;
+    width: 280px;
+    height: 340px;
+    background-color: #fff;
+    border-radius: 25px;
+    padding: 10px;
+}
+.card img{
+height: 65%;
+width: 100%;
+
+border-radius: 25px;
+object-fit: cover;
+object-position: center;
+}
+.card .down{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 7px;
+}
+.card h3{
+    font-size: 1rem;
+
+}
+.card h5{
+    font-size: 0.8rem;
+    color: grey;
+    font-weight: 300;
+
+
+}
+.card p{
+    font-size: 0.7rem;
+    color: grey;
+    font-weight: 100;
+}
+.content{
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.pCard{
+    background-color: #EBEBEB;
+    padding: 3px 8px;
+    border-radius: 20px;
+}
+.buynow{
+    background-color: #222;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+ 
+    border-radius: 20px;
+    padding: 2px 10px;
+}
+.buynow span{
+    margin-left: 5px;
+    height: 20px;
+    width:20px;
+    background-color: #fff;
+    color: black;
+    border-radius: 50%;
+}
+body::-webkit-scrollbar{
+    display: none;
+}
+button{
+    background-color: #222;
+    color: #fff;
+    font-family: pin;
+    font-size: 0.7rem;
+    border: none;
+      cursor: pointer;
+}
+.buynow:active{
+    scale: 0.95;
+}
+h5.blur{
+    top: 20px;
+    left: 20px;
+    position: absolute;
+      font-size: 0.6rem;
+    font-weight: 100;
+  
+    padding: 5px 8px;
+    color: #fff;
+    width: fit-content;
+    background-color: rgba(7, 7, 7, 0.208);
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+}
+
+section.cartSection{
+    position: fixed;        
+    top: 66px;                
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 66px);
+
+    background-color: #EBEBEB;
+    padding: 30px 40px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+
+    overflow-y: auto;
+
+    transform: translateY(100%);   
+    transition: transform 0.3s ease;
+
+    z-index: 98;
+}
+
+.cartSection.active{
+    transform: translateY(0);
+}
+
+
